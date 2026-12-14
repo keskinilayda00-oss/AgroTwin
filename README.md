@@ -2,7 +2,7 @@
 
 
 
-\*\*TEKNOFEST 2026 Tarım Teknolojileri Yarışması\*\* kapsamında geliştirilen, tarımsal üretim süreçlerini, bitki büyüme dinamiklerini ve çevresel faktörleri (rüzgar, don ve kuraklık senaryoları) 3B ortamda modelleyen \*\*Unity 3D (C#)\*\* tabanlı dijital ikiz prototipidir.
+\*\*Tarım Teknolojileri \*\* kapsamında geliştirilen, tarımsal üretim süreçlerini, bitki büyüme dinamiklerini ve çevresel faktörleri (rüzgar, don ve kuraklık senaryoları) 3B ortamda modelleyen \*\*Unity 3D (C#)\*\* tabanlı dijital ikiz prototipidir.
 
 
 
